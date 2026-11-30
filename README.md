@@ -97,6 +97,6 @@ Interpretation: gaps are measured against the median premise price for each item
 ## Sources
 - PriceCatcher, OpenDOSM (CC BY 4.0): https://open.dosm.gov.my/data-catalogue/pricecatcher
 - KPDN, Eid al-Fitr 2026 maximum-price scheme list: (https://www.kpdn.gov.my/images/2025/pengumuman/SENARAI-BARANGAN-SHMMP-HARI-RAYA-PUASA-2026.pdf)
-- Utusan Malaysia, "Harga teluar ayam jatuh lebihan bekalan di pasaran", 14 Apr 2026: (https://www.utusan.com.my/berita/2026/04/harga-telur-ayam-jatuh-lebihan-bekalan-di-pasaran/)
+- Utusan Malaysia, "Harga telur ayam jatuh lebihan bekalan di pasaran", 14 Apr 2026: (https://www.utusan.com.my/berita/2026/04/harga-telur-ayam-jatuh-lebihan-bekalan-di-pasaran/)
 - Astro Awani, Eid al-Fitr 2026 scheme ceilings: (https://www.astroawani.com/berita-malaysia/shmmp-aidilfitri-2026-27-barangan-disenaraikan-kacang-dal-tambahan-baharu)
 - ZS Commerce, Grade A egg price chart (average price per 30 eggs): (https://zscommerce.my/harga/telur-ayam-gred-a, average price per 30 eggs)

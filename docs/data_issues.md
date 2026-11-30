@@ -1,5 +1,5 @@
 # Data issues log (PriceCatcher, Jan-Jun 2026)
-Status: all six months checked (10,160,224 rows); basket selection pending.
+Status: all six months checked (10,160,224 rows); 21-item basket finalized in docs/basket_items.csv.
 
 ## 1. Item codes missing from item lookup
 - 154,441 rows (1.52%), 14 codes; 1.3-1.7% in every month. Prices look normal (January median RM7.20).
@@ -29,7 +29,7 @@ Status: all six months checked (10,160,224 rows); basket selection pending.
 - Decision: do not auto-correct; exclude from main analysis.
 
 ## 7. Low outliers
-- 1,649 rows below 0.2x the item median (145-408 per month). January: mostly leafy vegetables and fish sold per kg; two premises supply 37 of 298. Unclear whether typos or end-of-day discounts.
+- 1,649 rows below 0.2x the item median (145-408 per month). January: mostly leafy vegetables and fish sold per kg; two premises supply 37 of 298. Unclear whether these reflect data-entry typos or genuine discounts.
 - Decision: exclude rows outside 0.2x-5x of the item median; run a sensitivity check with and without the filter.
 
 ## 8. Premise types
