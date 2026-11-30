@@ -86,7 +86,7 @@ Interpretation: gaps are measured against the median premise price for each item
 2. Run `notebooks/01_explore.ipynb`: it downloads the PriceCatcher files (Jan-Jun 2026) into `data/raw` and builds `docs/basket_items.csv`.
 3. Run `sql/01_schema.sql` in pgAdmin to create the tables.
 4. Run `notebooks/02_load_postgres.ipynb`. Edit the port in its first cell if yours differs; it asks for your PostgreSQL password when you run it.
-5. Run `sql/02_constraints.sql` to `sql/08_scheme_check.sql`, in numeric order.
+5. Run `sql/02_constraints.sql` to `sql/09_dashboard_view.sql`, in numeric order (09 builds the views used by the Power BI report).
 
 ## Status
 - [x] Load and clean data

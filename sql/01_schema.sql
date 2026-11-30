@@ -12,7 +12,7 @@ create table dim_premise (
     premise_code  INTEGER PRIMARY KEY,
     premise       TEXT,
     address       TEXT,
-    premise type  TEXT,
+    premise_type  TEXT,
     state         TEXT,
     district      TEXT
 );
